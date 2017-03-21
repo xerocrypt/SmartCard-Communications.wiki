@@ -31,10 +31,15 @@ This seems more promising for the storage and use of OpenPGP keys, though I've y
 
 ## PKCS #15 Tool (Linux)
 `$pkcs15-tool --list-applications` [List supported applications]
+
 `$pkcs15-tool --list-keys` [List private keys]
+
 `$pkcs15-tool --list-public-keys` [List public keys]
+
 `$pkcs15-tool --change-pin` [Change card PIN]
+
 `$pkcs15-tool --list-data-objects` [List all data objects]
+
 `$pkcs15-tool --dump` [Dump all data objects]
 
 
