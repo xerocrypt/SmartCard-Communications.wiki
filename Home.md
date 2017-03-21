@@ -7,31 +7,14 @@
 * [ZeitControl BasicCard ZC5.4](https://github.com/xerocrypt/SmartCard-Communications/wiki/BasicCard-ZC5.4)
 
 
+## General Smart Card Programming Utilities
+[PKCS#15 Tool](https://github.com/xerocrypt/SmartCard-Communications/wiki/PKCS%2315-Tool)
+
+
 ## OpenPGP Cryptographic Key Storage
 The second set of kit I acquired was for storage and use of conventional OpenPGP keys, with the SCR3500 reader chosen for portability.
 * ZeitControl BasicCard ZC5.4
 * Identive SCR3500
-
-
-## BasicCard ZC5.4 Smart Card
-Has 16KB EEPROM and limited processor functions. The card is programmable and customisable to some degree, using the ZeitControl BasicCard development software.
-This seems more promising for the storage and use of OpenPGP keys, though I've yet to test this.
-
-The wiki page for this card is [here...](https://github.com/xerocrypt/SmartCard-Communications/wiki/BasicCard-ZC5.4)
-
-
-## PKCS #15 Tool (Linux)
-`$pkcs15-tool --list-applications` [List supported applications]
-
-`$pkcs15-tool --list-keys` [List private keys]
-
-`$pkcs15-tool --list-public-keys` [List public keys]
-
-`$pkcs15-tool --change-pin` [Change card PIN]
-
-`$pkcs15-tool --list-data-objects` [List all data objects]
-
-`$pkcs15-tool --dump` [Dump all data objects]
 
 
 ## Python
