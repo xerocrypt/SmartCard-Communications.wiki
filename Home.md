@@ -4,6 +4,7 @@ Kit:
 * ACOS3 Smart Card
 * Gemalto IDBridge CT30 card reader
 
+![](https://xerocrypt.github.io/articles/images/CardReaderKit.jpg)
 
 ## ACOS3 Smart Card
 The ACOS3 card has 32KB of EEPROM, and initially it seemed ideal for my project. As it turns out, the card functions more as a storage medium with native functionality limited to read/write operations. These operations are performed by sending machine code instructions known as Application Protocol Data Units (APDUs) to the card.
