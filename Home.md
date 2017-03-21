@@ -2,20 +2,9 @@
 
 ![](https://xerocrypt.github.io/articles/images/CardReaderKit.jpg)
 
-Cards:
-* [https://github.com/xerocrypt/SmartCard-Communications/wiki/ACOS3](ACS ACOS3)
+## Cards
+* [ACS ACOS3](https://github.com/xerocrypt/SmartCard-Communications/wiki/ACOS3)
 * [ZeitControl BasicCard ZC5.4](https://github.com/xerocrypt/SmartCard-Communications/wiki/BasicCard-ZC5.4)
-
-## ACOS3 Smart Card
-The ACOS3 card has 32KB of EEPROM, and initially it seemed ideal for my project. As it turns out, the card functions more as a storage medium with native functionality limited to read/write operations. These operations are performed by sending machine code instructions known as Application Protocol Data Units (APDUs) to the card.
-
-For example, the following command:
-`WRITE: 11 BYTES TO 00 3Ah: HELLO WORLD`
-
-Would be sent to the card as:
-`91 00 3A 48 65 6C 6C 6F 20 57 6F 72 6C 64`
-
-So using the ACOS card would likely require the development of a custom application with its own hardware drivers. However, it's just about possible to script a series of actions using the g(scriptor) application, which is available for Linux.
 
 
 ## OpenPGP Cryptographic Key Storage
