@@ -28,6 +28,8 @@ The second set of kit I acquired was for storage and use of conventional OpenPGP
 Has 16KB EEPROM and limited processor functions. The card is programmable and customisable to some degree, using the ZeitControl BasicCard development software.
 This seems more promising for the storage and use of OpenPGP keys, though I've yet to test this.
 
+The wiki page for this card is [here...](https://github.com/xerocrypt/SmartCard-Communications/wiki/BasicCard-ZC5.4)
+
 
 ## PKCS #15 Tool (Linux)
 `$pkcs15-tool --list-applications` [List supported applications]
