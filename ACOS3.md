@@ -33,6 +33,27 @@ Get random number: 80 84 00 00 08
 Create session key from random number: 80 82 00 00 10 [Eight bytes rnd num] [8 bytes rnd terminal num]
 
 Submit PIN and code: 80 20 06 00 08 [8-byte code]
+
 New PIN: 80 24 00 00 08 [PIN]
 
+Get card serial number: 80 14 00 00 08
 
+The last two bytes of the response is the status code.
+
+Get card revision number: 80 14 06 00 00
+
+The last two bytes is the status code.
+
+Get card EEPROM size: 80 14 05 00 00
+
+The last byte of the response indicates the EEPROM size.
+
+Select file: 80 A4 00 00 02 [2-byte file ID]
+
+The Personalisation File address is 'FF 02'.
+
+The Security File is at address 'FF 03'.
+
+The User File Management File is at address 'FF04'.
+
+The Account File is at 'FF 05'.
