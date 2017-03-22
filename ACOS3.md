@@ -20,35 +20,36 @@ Would be sent to the card as:
 
 So using the ACOS card would likely require the development of a custom application with its own hardware drivers. However, it's just about possible to script a series of actions using the g(scriptor) application, which is available for Linux.
 
+
+## Working Examples from Manufacturer Documentation
 To perform actions with the card, I needed to consult the manufacturer's documentation.
 
+Submit IC code: `80 20 07 00 08 41 43 4F 53 54 45 53 54`
 
-Customising the ATR
-Submit IC code: 80 20 07 00 08 41 43 4F 53 54 45 53 54
-Select FF 07: 80 A4 00 00 02 FF 07
-Write 4 bytes to ATR file: 80 D2 00 00 04 96 02 12 34
+Select FF 07: `80 A4 00 00 02 FF 07`
 
-Get random number: 80 84 00 00 08
+Write 4 bytes to ATR file: `80 D2 00 00 04 96 02 12 34`
 
-Create session key from random number: 80 82 00 00 10 [Eight bytes rnd num] [8 bytes rnd terminal num]
+Get random number: `80 84 00 00 08`
 
-Submit PIN and code: 80 20 06 00 08 [8-byte code]
+Create session key from random number: `80 82 00 00 10 [Eight bytes rnd num] [8 bytes rnd terminal num]`
 
-New PIN: 80 24 00 00 08 [PIN]
+Submit PIN and code: `80 20 06 00 08 [8-byte code]`
 
-Get card serial number: 80 14 00 00 08
+New PIN: `80 24 00 00 08 [PIN]`
 
-The last two bytes of the response is the status code.
 
-Get card revision number: 80 14 06 00 00
+The last two bytes of the responses to the following are status codes.
+Get card serial number: `80 14 00 00 08`
 
-The last two bytes is the status code.
+Get card revision number: `80 14 06 00 00`
 
-Get card EEPROM size: 80 14 05 00 00
+Get card EEPROM size: `80 14 05 00 00`
 
 The last byte of the response indicates the EEPROM size.
 
-Select file: 80 A4 00 00 02 [2-byte file ID]
+
+Select file: `80 A4 00 00 02 [2-byte file ID]`
 
 The Personalisation File address is 'FF 02'.
 
