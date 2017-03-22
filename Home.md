@@ -8,6 +8,8 @@
 
 
 ## General Smart Card Programming Utilities
+The problem with using Smart Cards is there's no standard processor architecture, and therefore no common programming language (JavaCards are the exception). The researcher must determine the instruction set, memory structure and APDU format in order to make the card perform whatever operations.
+
 [PKCS#15 Tool](https://github.com/xerocrypt/SmartCard-Communications/wiki/PKCS%2315-Tool)
 
 
