@@ -40,6 +40,7 @@ New PIN: `80 24 00 00 08 [PIN]`
 
 
 The last two bytes of the responses to the following are status codes.
+
 Get card serial number: `80 14 00 00 08`
 
 Get card revision number: `80 14 06 00 00`
