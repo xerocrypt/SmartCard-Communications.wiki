@@ -1,3 +1,5 @@
+![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/images/basiccard-dev-kit-small.jpg)
+
 Manufactured by ZeitControl and also known as the 'BasicCard Professional', this is a programmable type of Smart Card.
 * The basic specs are:
 * Security: AES OMAC EAX DES
