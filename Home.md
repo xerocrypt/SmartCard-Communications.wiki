@@ -11,7 +11,7 @@ The problem with using Smart Cards is there's no standard processor architecture
 [PKCS#15 Tool](https://github.com/xerocrypt/SmartCard-Communications/wiki/PKCS%2315-Tool)
 
 ## Microprocessor (Fixed Function) Card Development Kit
-![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/acos-card-dev-kit.jpg)
+![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/articles/images/basiccard-dev-kit-small.jpg)
 
 * ACS ACOS3 Card
 * Gamalto GemPlus Reader
