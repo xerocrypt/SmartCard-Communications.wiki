@@ -5,6 +5,8 @@ Manufactured by ZeitControl and also known as the 'BasicCard Professional', this
 * Protocols: T=0, T=1
 * EEPROM: 16KB
 
+Unlike the ACOS3 and other fixed function cards, the BasicCard has a region of storage to enable programmers to load their own programs onto it. Also, ZeitControl has published the BasicCard Development Environment that enables the machine code to be generated from a high-level language.
+
 Programs can be coded in ZC-Basic and compiled into image files to be loaded onto the hardware. A BasicCard Development Environment is required for this - this is available from ZeitControl as a free download. The EEPROM should comfortably accommodate a program with ~2000 lines of code. This is different from the ACOS3, which processes sent from an external source.
 
 When adding a function to the source, the programmer inserts identifiers for that function before the function name. e.g.
@@ -38,6 +40,18 @@ The card also has several native cryptographic routines that could be implemente
 
 All key lengths are supported: 128, 192, and 256 bits
 
+
+## Compiling the Program
+The COMMANDS.DEF file must be included when compiling, so the Development Environment needs to find it. You might need to click 'Options...' and 'Environment'. In the Registry Variables window, reset the ZCINC parameter to its default, and select the ZCPORT for the card reader.
+
+Right-click 'Terminal Programs' and create a new file here. In the Project Settings, I selected all options for the output files - these should give us more information about the hardware.
+
+
+
+
+Next, right-click on the project directory, and select 'Build All'. You'll get compiler messages showing the data and EEPROM usage.
+
+To execute the program, 
 
 ## References
 ZEITCONTROL CARDSYSTEMS. 2012. _Professional and MultiApplication BasicCard Datasheet_. [PDF].
