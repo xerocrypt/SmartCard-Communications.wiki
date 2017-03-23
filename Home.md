@@ -1,7 +1,5 @@
 # SmartCard Research
 
-![](https://xerocrypt.github.io/articles/images/CardReaderKit.jpg)
-
 ## Cards
 * [ACS ACOS3](https://github.com/xerocrypt/SmartCard-Communications/wiki/ACOS3)
 * [ZeitControl BasicCard ZC5.4](https://github.com/xerocrypt/SmartCard-Communications/wiki/BasicCard-ZC5.4)
@@ -12,8 +10,15 @@ The problem with using Smart Cards is there's no standard processor architecture
 
 [PKCS#15 Tool](https://github.com/xerocrypt/SmartCard-Communications/wiki/PKCS%2315-Tool)
 
+## Microprocessor (Fixed Function) Card Development Kit
+![](https://xerocrypt.github.io/articles/images/CardReaderKit.jpg)
 
-## OpenPGP Cryptographic Key Storage
+* ACS ACOS3 Card
+* Gamalto GemPlus Reader
+
+## Programmable Card Development Kit
+![](https://github.com/xerocrypt/xerocrypt.github.io/blob/master/images/basiccard-dev-kit-small.jpg)
+
 The second set of kit I acquired was for storage and use of conventional OpenPGP keys, with the SCR3500 reader chosen for portability.
 * ZeitControl BasicCard ZC5.4
 * Identive SCR3500
